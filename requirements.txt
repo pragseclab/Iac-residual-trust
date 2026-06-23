@@ -1,0 +1,4 @@
+aiohttp>=3.9
+dnspython>=2.6
+PyYAML>=6.0
+tldextract>=5.1

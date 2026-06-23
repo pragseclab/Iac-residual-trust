@@ -1,0 +1,27 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.claude/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node / VS Code extension build artifacts
+node_modules/
+out/
+*.vsix
+
+# Secrets / local config
+.env
+.env.*
+
+# Locally generated pipeline outputs
+fresh_run/
+work/

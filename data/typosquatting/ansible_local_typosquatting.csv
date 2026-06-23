@@ -1,0 +1,15 @@
+Complete Path,Domain_or_IP,Original Domain
+Adam-B-Davenport@ansible-setup,radarr.box,readarr.box
+cheemon2212@pms-ansible,xxxxxxxxxxxx.com,xxxxxxxxxxx.com
+cheemon2212@pms-ansible,xxxxxxxxxxx.com,xxxxxxxxxxxx.com
+dgnorris30@ansible,anisble.com,ansible.com
+dgnorris30@ansible,ansible.com,anisble.com
+gorvladkid@ansible,eample.com,example.com
+kdelwat@osm-ansible,github.co,github.com
+lj020326@ansible-datacenter,example.com,examples.com
+mediafellows@ansible-role-graylog,my-dummy-domin.com,my-dummy-domain.com
+mediapeers@ansible-role-graylog,my-dummy-domin.com,my-dummy-domain.com
+ReconInfoSec@ansible-okta-modules,unicors.lol,unicorns.lol
+shaded-enmity@ansible-schema-generator,mydomain.org,my_domain.org
+testormoo@ansible-azure-complete,window.net,windows.net
+vinodhalaharvi@ansible-examples,mydomain.org,my_domain.org
